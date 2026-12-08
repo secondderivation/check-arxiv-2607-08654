@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this review and the original paper."
+authors:
+  - name: "Second Derivation"
+title: "Review of 2607.08654v1"
+version: 0.1.0-rc2
+url: https://github.com/secondderivation/check-arxiv-2607-08654
